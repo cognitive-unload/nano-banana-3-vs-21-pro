@@ -56,4 +56,4 @@ Optional `--threshold N` zeroes RGB+A where `alpha <= N` (default `0`, lossless 
 - `clean_nb3_alpha.py` is released under the MIT License.
 - Test runs executed in [Google Flow](https://flow.google.com/) on 9–10 Dec 2026.
 - Reddit sources tested: [r/GeminiAI photorealism backlash thread](https://www.reddit.com/r/GeminiAI/comments/1ygrkky/nano_banana_3_ai_slop_compared_to_21/) and [r/GeminiAI transparent PNG `alpha=0` RGB noise discovery thread](https://www.reddit.com/r/GeminiAI/comments/1yg6uzb/nano_banana_3s_8k_transparent_png_was_55_mb_so_i/).
-- Video: Cognitive Unload YouTube Short (link added on release).
+- Video: [Did Google's Nano Banana 3 Ruin Realism? (20-Detail Stress Test)](https://youtube.com/shorts/0SxEFuImFGA) — Cognitive Unload YouTube Short.
